@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-16",
+  "strategy": "History-preserving subtree imports; source files unchanged",
+  "sources": [
+    {
+      "repository": "Mohammadmsh84/BioElec-HW01-Biosignal-Front-Ends",
+      "branch": "main",
+      "commit": "e0b88c8b219a2c06187359aabb84a843ae792827",
+      "tree": "d100d4ec4b1227d8672d8d15ec65b5c2ae298ce6",
+      "directory": "BioElec-HW01-Biosignal-Front-Ends",
+      "files": {
+        "Draft5.asc": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "bfbd118427fc2213990b188eafbaa85d13bb083e"
+        },
+        "Draft5.log": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "df20d4543216a6d9ab689e7ebb6eb275b3986477"
+        },
+        "Draft5.op.raw": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "cb270f8e19f8cb7f8335adc171e00ddcd7b2afce"
+        },
+        "Draft5.raw": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "37baadb0326eaff53cd786b877221b546dc88dd3"
+        },
+        "Draft6.plt": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0975f05efb3d14954204a4f90a944ac5039f92ee"
+        },
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5801d94dde4748689635633e9c9e359f8d4c4a98"
+        },
+        "Sim1.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "6b81d73454feef1e66cbeb7721cba1bb43290067"
+        },
+        "Sim2.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9e67806a80196c66fd58f5acb9010f256d47f2b1"
+        },
+        "Sim3.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "eacab49d9d84e38f0f6839be7e4e006aa819ce63"
+        },
+        "Sim4.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3686e0b2ca099ed970f68621930f5d7bb2397f72"
+        },
+        "Sim5.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "40efef52042017d8b02d12c1c3a96a67df071de2"
+        },
+        "Sim6.jpg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c7d91209fa7bf7912bb527e0d48723431d8ae78a"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b94d516a7e94e50045969b084edf7c316f0802f0"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "57285b1bc4206bb2c54f133cdea71cc50e7d343f"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "922661b2bd527ed16ddbd4254716be0ba4624d3b"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4f260beb6dcbb437ee15077807080b1d9ac2dc4a"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0bd514f2d46c9084bc034e2af0f35e55633521cc"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3e85b48d91e603d47f94548bbbffe449077af33b"
+        },
+        "solution-page-06.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "800e40cc013eb491a8fe7c1f8a0b9fc26e07da0e"
+        },
+        "solution-page-07.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5267d7bf43bf199808c5265e252a52703dab4b09"
+        },
+        "solution-page-08.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b269e28e68848e56f5dc86ab84a875ede8ed3b5c"
+        },
+        "solution-page-09.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "686751b4a68c60139f05eb778e78cc35878cdc54"
+        },
+        "solution-page-10.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "cf78140638eaca58869bdd618d63b2a7acca34bc"
+        },
+        "solution-page-11.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "65725f5e9db5fa5b0a7b8feb4591818ad7c92213"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d18cdbeb4579f81ceb1ac679d2af5ec66243e844"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "933dcd40a0107e989f2fa48abd625d5aed27f5a9"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/BioElec-HW02-Transistor-Amplifiers-and-Noise",
+      "branch": "main",
+      "commit": "8f4ebed0432f448ee79f06ece9574fe03a989d82",
+      "tree": "78c851d7826fc64511085e80f40a3c1ec1b46f1e",
+      "directory": "BioElec-HW02-Transistor-Amplifiers-and-Noise",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "64985400a0113fbeb55dbac768af386df5ebfc16"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "487473af954b4d6329a68d95a459f6559ab3fd5c"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "603ce78728540eb604f919057546cc614f350bda"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a023d919564bec47887a3d419ad3aac6bb8801d9"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ae35fa06e1c54e3cf2c7735a190911d5f1914063"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c615da16c10402216a624669c429aa2fe366e3fd"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5e77c644fea6cd7934a17d26f7150d1b002c7da7"
+        },
+        "solution-page-06.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4817afd6993ef9d3cf9b882c0554bd6da426f602"
+        },
+        "solution-page-07.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9004e0ff2d86f71afdfc94f556c7f507e4738b48"
+        },
+        "solution-page-08.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c1fb9b67e2b453a6289447464c107c48331c9248"
+        },
+        "solution-page-09.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "783f7d136756de586b1ceea4559d8150e1521481"
+        },
+        "solution-page-10.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a467db1a16e00e88a8614017a0c2ba9ad3730650"
+        },
+        "solution-page-11.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f8eff4076a30c5cca695c3501fd60ff2ab1c27f1"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1d69ecdb0ae989f6c105a8f8f9ef73bc5d526ed9"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1e8a305726dd230e39aaad6b2c85b01bb739b680"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/BioElec-HW03-Data-Converters-and-Isolation",
+      "branch": "main",
+      "commit": "f813542fe13e58c35a9c0f3880797dc2c249a2fb",
+      "tree": "835cfa13c967613b0b1ec4b0a73ebed837cf84b1",
+      "directory": "BioElec-HW03-Data-Converters-and-Isolation",
+      "files": {
+        "Circuit.jpg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1bbfaf97bd0916bf2f84854374328638b5a79456"
+        },
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "012d619fbb4c93f901f9a21161b22df236e5ecaa"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4e8a88a318c1dfd1dfb4294f45b4ac26a52de4ea"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "88ddd9ba09ed95ff20e52e923868c6bc8f32aa26"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ef12bc921d46e6957e9f0eeae0fe98b684ac13c2"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ead1e82f0f6766a8f4fd353756d4e18ecfa4d213"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "058c796b35d6c684fc33b3268ffa3983afa9587c"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a5a62f9edadcfdb99dd949e83e38fa6b088acec3"
+        },
+        "solution-page-06.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ef67051eb6a9173b1645137161298169aaf21522"
+        },
+        "solution-page-07.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9d1fe93ed60c28709ce0ef59588c0e9bb5cb2106"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b50ea466a9c3e9bf00aff52a6ea56048723b8607"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4832554bf934974c1f2d03ac17eb26d98dafd286"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/BioElec-HW04-Memory-DAC-and-Logic",
+      "branch": "main",
+      "commit": "8e49abf6d5952c26cc6809255bf36c15ba520f15",
+      "tree": "304dc8ca46c3d00e0e71d78d1822b5b3edfdf1ad",
+      "directory": "BioElec-HW04-Memory-DAC-and-Logic",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "70ab23c1b8a6c23f533be4bfcf1110858f00c75c"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "609891c0a48815ccde5db63bde7381a8d506e701"
+        },
+        "four.jpg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "326477175fea86b06578ad628c49afdb61a7e8ba"
+        },
+        "one.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1ce3c1959a8a02df93f76fea86478abb39bf1e7e"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9f5eb6d177cb18f49eb00d86fe4675531ccdb14c"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "87d110e682cb4e0e6595bd4651a98da7fdc5333c"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b331bbacf3e1cda2cf403d7e6ba39f70e48b2a42"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8e09e3afaa463c9edd4ffc1ee533a4e53aa5dc9b"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4dd6f656166973a6e4faa46784918d94b357dc46"
+        },
+        "solution-page-06.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9ff4cbbac48c2c07a6b2ff58b69fdddbf93efbaf"
+        },
+        "solution-page-07.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e0e0e6e863905aa15376c2ea5735ad798301a3b6"
+        },
+        "solution-page-08.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c5a0cd6c4bd76bdf3ac0999f3af6d343ab60ed82"
+        },
+        "solution-page-09.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "62571a2157eb055105aa4ca95653ece6af70b639"
+        },
+        "solution-page-10.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "464b071d658a2650f4318ea8c69b9d33b4d6afee"
+        },
+        "three.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f53c03f2731af92747f90d43bf93c92c484e496e"
+        },
+        "two.jpg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "cda8b46b9edf9cced2bf7631d28e8d033ca55c54"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "27d5f521757d92d97201d5864947668b012a5502"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "13ac41838758a97dd7963ef6a084eb0fd061a634"
+        }
+      }
+    }
+  ]
+}
