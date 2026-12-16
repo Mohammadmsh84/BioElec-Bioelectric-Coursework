@@ -139,7 +139,14 @@
           "type": "blob",
           "sha": "933dcd40a0107e989f2fa48abd625d5aed27f5a9"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "e0b88c8b219a2c06187359aabb84a843ae792827",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/BioElec-HW02-Transistor-Amplifiers-and-Noise",
@@ -223,7 +230,14 @@
           "type": "blob",
           "sha": "1e8a305726dd230e39aaad6b2c85b01bb739b680"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "8f4ebed0432f448ee79f06ece9574fe03a989d82",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/BioElec-HW03-Data-Converters-and-Isolation",
@@ -292,7 +306,14 @@
           "type": "blob",
           "sha": "4832554bf934974c1f2d03ac17eb26d98dafd286"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "f813542fe13e58c35a9c0f3880797dc2c249a2fb",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/BioElec-HW04-Memory-DAC-and-Logic",
@@ -391,7 +412,14 @@
           "type": "blob",
           "sha": "13ac41838758a97dd7963ef6a084eb0fd061a634"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "8e49abf6d5952c26cc6809255bf36c15ba520f15",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     }
   ]
 }
